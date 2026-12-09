@@ -1,7 +1,17 @@
 :root {
-  font-family: Inter, "Segoe UI", Arial, sans-serif;
-  color: #23332b;
-  background: #faf9f6;
+  --color-primary: #245547;
+  --color-primary-dark: #183e33;
+  --color-primary-soft: #eaf2ed;
+  --color-accent: #a84f32;
+  --color-text: #1e2c27;
+  --color-muted: #586a62;
+  --color-background: #f7f8f5;
+  --color-paper: #ffffff;
+  --color-border: #e0e7e2;
+  --color-footer-muted: #cbd7d0;
+  font-family: "DM Sans", "Segoe UI", Arial, sans-serif;
+  color: var(--color-text);
+  background: var(--color-background);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -21,6 +31,7 @@ body {
   min-width: 320px;
   min-height: 100vh;
   margin: 0;
+  background: var(--color-background);
 }
 
 a {
@@ -31,7 +42,7 @@ button:focus-visible,
 a:focus-visible,
 input:focus-visible,
 textarea:focus-visible {
-  outline: 3px solid rgb(217 127 86 / 60%);
+  outline: 3px solid rgb(168 79 50 / 55%);
   outline-offset: 3px;
 }
 
@@ -41,9 +52,9 @@ textarea:focus-visible {
 
 .site-header.MuiAppBar-root {
   z-index: 2;
-  border-bottom: 1px solid #eae8e1;
-  background: #fff;
-  color: #23332b;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-paper);
+  color: var(--color-text);
 }
 
 .main-toolbar.MuiToolbar-root {
@@ -56,7 +67,7 @@ textarea:focus-visible {
   align-items: center;
   gap: 10px;
   flex-shrink: 0;
-  color: #23332b;
+  color: var(--color-text);
   font-size: 17px;
   font-weight: 750;
   text-decoration: none;
@@ -69,7 +80,7 @@ textarea:focus-visible {
   height: 36px;
   place-items: center;
   border-radius: 12px;
-  background: #315b49;
+  background: var(--color-primary);
   color: #fff;
   font-size: 19px;
 }
@@ -87,16 +98,16 @@ textarea:focus-visible {
 
 .main-nav .MuiButton-root,
 .category-nav .MuiButton-root {
-  color: #52635a;
+  color: var(--color-muted);
 }
 
 .main-nav .MuiButton-root.active {
-  color: #315b49;
-  background: #edf3ee;
+  color: var(--color-primary-dark);
+  background: var(--color-primary-soft);
 }
 
 .account-nav .MuiButton-root {
-  color: #315b49;
+  color: var(--color-primary-dark);
 }
 
 .category-nav {
@@ -111,32 +122,33 @@ textarea:focus-visible {
   overflow: hidden;
   padding: clamp(56px, 8vw, 105px) 0;
   background:
-    radial-gradient(ellipse at 86% 20%, rgb(217 127 86 / 24%), transparent 32%),
-    linear-gradient(120deg, #f1eee5 0%, #f8f6f0 54%, #e8eee8 100%);
+    radial-gradient(ellipse at 86% 20%, rgb(168 79 50 / 15%), transparent 34%),
+    linear-gradient(120deg, #eaf2ed 0%, #f7f8f5 54%, #f6eae3 100%);
 }
 
 .hero-kicker,
 .eyebrow {
-  color: #a45b3a;
+  color: var(--color-accent);
   font-size: 12px;
   font-weight: 750;
-  letter-spacing: 1.6px;
+  letter-spacing: 1.3px;
 }
 
 .hero-title.MuiTypography-root {
   max-width: 700px;
   margin-top: 15px;
-  color: #22362b;
+  color: var(--color-primary-dark);
+  font-family: "Manrope", "DM Sans", sans-serif;
   font-size: clamp(42px, 7vw, 72px);
   font-weight: 700;
   line-height: 1.03;
-  letter-spacing: -3px;
+  letter-spacing: -2.5px;
 }
 
 .hero-copy.MuiTypography-root {
   max-width: 530px;
   margin-top: 20px;
-  color: #64736a;
+  color: var(--color-muted);
   font-size: 18px;
   line-height: 1.6;
 }
@@ -147,7 +159,7 @@ textarea:focus-visible {
 
 .welcome-note.MuiTypography-root {
   margin-top: 23px;
-  color: #64736a;
+  color: var(--color-muted);
   font-size: 13px;
 }
 
@@ -166,7 +178,7 @@ textarea:focus-visible {
 
 .section-heading h2 {
   margin: 6px 0 8px;
-  color: #23332b;
+  color: var(--color-text);
   letter-spacing: -1px;
 }
 
@@ -179,28 +191,28 @@ textarea:focus-visible {
   height: 100%;
   flex-direction: column;
   overflow: hidden;
-  border: 1px solid #ece9e2;
-  box-shadow: 0 4px 18px rgb(45 53 43 / 5%);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 4px 18px rgb(30 55 44 / 6%);
   transition: transform 160ms ease, box-shadow 160ms ease;
 }
 
 .product-card.MuiCard-root:hover {
   transform: translateY(-3px);
-  box-shadow: 0 12px 28px rgb(45 53 43 / 11%);
+  box-shadow: 0 12px 28px rgb(30 55 44 / 12%);
 }
 
 .product-category.MuiTypography-root {
-  color: #a45b3a;
-  font-size: 10px;
+  color: var(--color-accent);
+  font-size: 11px;
   font-weight: 750;
-  letter-spacing: 1px;
+  letter-spacing: 0.8px;
 }
 
 .product-title.MuiTypography-root {
   display: -webkit-box;
   min-height: 56px;
   overflow: hidden;
-  color: #26382e;
+  color: var(--color-text);
   font-size: 17px;
   line-height: 1.4;
   -webkit-box-orient: vertical;
@@ -209,13 +221,14 @@ textarea:focus-visible {
 
 .product-price.MuiTypography-root {
   margin-top: 10px;
-  color: #315b49;
+  color: var(--color-primary);
   font-weight: 750;
 }
 
 .page-title.MuiTypography-root {
   margin: 6px 0 10px;
-  color: #23332b;
+  color: var(--color-text);
+  font-family: "Manrope", "DM Sans", sans-serif;
   letter-spacing: -1.2px;
 }
 
@@ -225,7 +238,7 @@ textarea:focus-visible {
 
 .results-count.MuiTypography-root {
   margin-bottom: 16px;
-  color: #64736a;
+  color: var(--color-muted);
   font-size: 14px;
 }
 
@@ -246,7 +259,7 @@ textarea:focus-visible {
 }
 
 .empty-message h2 {
-  color: #23332b;
+  color: var(--color-text);
 }
 
 .inline-retry {
@@ -269,26 +282,26 @@ textarea:focus-visible {
   max-height: 600px;
   aspect-ratio: 1 / 1;
   border-radius: 18px;
-  background: #f0eee8;
+  background: #eef1ed;
   object-fit: cover;
 }
 
 .detail-price {
   margin: 18px 0 !important;
-  color: #315b49;
+  color: var(--color-primary);
   font-size: 25px !important;
   font-weight: 750 !important;
 }
 
 .detail-description {
   margin-bottom: 26px !important;
-  color: #64736a;
+  color: var(--color-muted);
   line-height: 1.8 !important;
   white-space: pre-line;
 }
 
 .back-link.MuiButton-root {
-  color: #315b49;
+  color: var(--color-primary);
 }
 
 .cart-item.MuiCard-root {
@@ -328,7 +341,7 @@ textarea:focus-visible {
   display: flex;
   justify-content: space-between;
   margin-top: 18px;
-  border-top: 1px solid #eae8e1;
+  border-top: 1px solid var(--color-border);
   padding-top: 16px;
 }
 
@@ -337,8 +350,8 @@ textarea:focus-visible {
 }
 
 .auth-card.MuiCard-root {
-  border: 1px solid #ece9e2;
-  box-shadow: 0 10px 35px rgb(45 53 43 / 6%);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 10px 35px rgb(30 55 44 / 7%);
 }
 
 .auth-card .MuiCardContent-root {
@@ -347,13 +360,13 @@ textarea:focus-visible {
 
 .auth-alternative {
   margin-top: 20px !important;
-  color: #64736a;
+  color: var(--color-muted);
   text-align: center;
 }
 
 .auth-alternative a,
 .site-footer a {
-  color: #315b49;
+  color: var(--color-primary);
   font-weight: 650;
 }
 
@@ -367,8 +380,8 @@ textarea:focus-visible {
 
 .site-footer {
   padding: 42px 0 22px;
-  background: #22362b;
-  color: #f2f1e9;
+  background: var(--color-primary-dark);
+  color: #f6f8f5;
 }
 
 .footer-grid {
@@ -381,7 +394,7 @@ textarea:focus-visible {
 
 .footer-about p {
   margin-top: 10px;
-  color: #c1ccc4;
+  color: var(--color-footer-muted);
 }
 
 .footer-heading.MuiTypography-root {
@@ -391,19 +404,19 @@ textarea:focus-visible {
 
 .site-footer .MuiTypography-body2 {
   margin-bottom: 5px;
-  color: #c1ccc4;
+  color: var(--color-footer-muted);
 }
 
 .site-footer a {
-  color: #f2d4c3;
+  color: #f4c7b2;
 }
 
 .copyright.MuiTypography-root {
   display: block;
   margin-top: 32px;
-  border-top: 1px solid rgb(255 255 255 / 15%);
+  border-top: 1px solid rgb(255 255 255 / 18%);
   padding-top: 18px;
-  color: #c1ccc4;
+  color: var(--color-footer-muted);
 }
 
 @media (max-width: 800px) {
@@ -425,7 +438,7 @@ textarea:focus-visible {
   }
 
   .hero-title.MuiTypography-root {
-    letter-spacing: -2px;
+    letter-spacing: -1.8px;
   }
 }
 

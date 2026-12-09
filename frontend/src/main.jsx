@@ -10,19 +10,24 @@ import "./index.css";
 const theme = createTheme({
   palette: {
     mode: "light",
-    primary: { main: "#315b49", dark: "#234535" },
-    secondary: { main: "#d97f56" },
-    background: { default: "#faf9f6", paper: "#ffffff" },
+    primary: { main: "#245547", dark: "#183e33" },
+    secondary: { main: "#a84f32", dark: "#873d28" },
+    background: { default: "#f7f8f5", paper: "#ffffff" },
+    text: { primary: "#1e2c27", secondary: "#586a62" },
+    divider: "#e0e7e2",
   },
   typography: {
-    fontFamily: '"Inter", "Segoe UI", Arial, sans-serif',
-    button: { textTransform: "none", fontWeight: 650 },
-    h1: { fontWeight: 700 },
-    h2: { fontWeight: 650 },
-    h3: { fontWeight: 650 },
-    h4: { fontWeight: 650 },
+    fontFamily: '"DM Sans", "Segoe UI", Arial, sans-serif',
+    button: { textTransform: "none", fontWeight: 700 },
+    h1: { fontFamily: '"Manrope", "DM Sans", sans-serif', fontWeight: 750 },
+    h2: { fontFamily: '"Manrope", "DM Sans", sans-serif', fontWeight: 700 },
+    h3: { fontFamily: '"Manrope", "DM Sans", sans-serif', fontWeight: 700 },
+    h4: { fontFamily: '"Manrope", "DM Sans", sans-serif', fontWeight: 700 },
+    h5: { fontFamily: '"Manrope", "DM Sans", sans-serif', fontWeight: 700 },
+    h6: { fontFamily: '"Manrope", "DM Sans", sans-serif', fontWeight: 700 },
+    body1: { lineHeight: 1.6 },
   },
-  shape: { borderRadius: 12 },
+  shape: { borderRadius: 14 },
 });
 
 createRoot(document.getElementById("root")).render(
